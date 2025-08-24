@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="reset.css"> -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Inconsolata:wght@200..900&family=Maven+Pro:wght@400..900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Document</title>
+</head>
+<body class="h-screen flex flex-col font-[family-name:var(--inconsolata)]">
+    <header class="h-[682px] bg-[url(./assets/top-background.svg)] bg-no-repeat bg-cover flex-1">
+        <section class="flex flex-col items-center justify-middle text-[var(--base-gray-200)] mt-[120px] m-auto w-[680px] text-center">
+            <div class="h-[96px] w-[96px] rounded-[50%] border-2 border-[var(--main-red)] flex items-center justify-middle">
+                <img src="./assets/profile.png" class="h-[86px] w-[86px] rounded-[50%] m-auto" alt="imagem do perfil">
+            </div>
+            <div class="flex flex-col items-center mt-[56px]">
+                <p class="text-xl">Hello World! Meu nome é <span class="text-[var(--main-red)]">Otávio Pinheiro</span> e sou</p>
+                <h1 class="text-6xl text-[var(--base-gray-100)] mt-[8px] font-bold font-[family-name:var(--asap)]">Desenvolvedor PHP</h1>
+                <p class="text-sm text-[var(--base-gray-300)] mt-[20px] font-[family-name:var(--maven-pro)]">Transformo necessidades em aplicações reais, envolventes e funcionais. Desenvolvo sistemas através da minha paixão pela tecnologia, contribuindo com soluções inovadoras e eficazes para desafios complexos.</p>
+            </div>
+            <div class="flex gap-[12px] mt-[80px] mb-[128px]">
+                <div class="space-x-1">
+                    <span class="bg-[var(--main-green)] text-[var(--base-gray-500)] rounded-xl text-md font-bold px-[12px] py-[4px]">GitHub</span>
+                </div>
+                
+                <div class="space-x-1">
+                    <span class="bg-[var(--main-purple)] text-[var(--base-gray-500)] rounded-xl text-md font-bold px-[12px] py-[4px]">PHP</span>
+                </div>
+                
+                <div class="space-x-1">
+                    <span class="bg-[var(--main-blue)] text-[var(--base-gray-500)] rounded-xl text-md font-bold px-[12px] py-[4px]">CSS</span>
+                </div>
+                
+                <div class="space-x-1">
+                    <span class="bg-[var(--main-red)] text-[var(--base-gray-500)] rounded-xl text-md font-bold px-[12px] py-[4px]">HTML</span>
+                </div>
+                
+                <div class="space-x-1">
+                    <span class="bg-[var(--main-yellow)] text-[var(--base-gray-500)] rounded-xl text-md font-bold px-[12px] py-[4px]">Javascript</span>
+                </div>
+            </div>
+        </section>
+    </header>
+    <main class="h-[921px] bg-[var(--base-gray-500)] flex-1">
+        <section class="mt-[72px] m-auto flex flex-col items-center justify-middle">
+            <p class="text-[var(--main-red)] text-xl">Meu Trabalho</p>
+            <h2 class="text-2xl text-[var(--base-gray-100)] mt-[8px] font-bold font-[family-name:var(--asap)]">Veja os projetos em destaque</h2>
+        </section>
+
+        <section class="w-[1040px] mt-[56px] mb-[144px] m-auto grid grid-cols-2 gap-[24px]">
+            <div class="m-auto bg-[var(--base-gray-400)] rounded-xl grid grid-cols-2 gap-[4px]">
+                <div class="rounded-lg mr-[1px] m-[12px]">
+                    <img class="m-auto" src="./assets/travelgram.svg" alt="Travelgram">
+                </div>
+                <div class="ml-[8px] m-[12px]">
+                    <div class="mt-[8px] m-auto">
+                        <p class="font-bold font-[family-name:var(--asap)] text-base text-[var(--base-gray-100)]">Travelgram</p>
+                        <p class="text-sm font-[family-name:var(--maven-pro)] text-[var(--base-gray-200)] mt-[8px]">Rede social onde as pessoas mostram os registros de suas viagens pelo mundo</p>
+                    </div>
+                    <div class="flex gap-[8px] mt-[31px] mb-[8px] m-auto">
+                        <div class="">
+                            <span class="bg-[var(--main-purple)] text-[var(--base-gray-500)] rounded-xl text-xs font-bold px-[8px] py-[2px]">PHP</span>
+                        </div>
+                        
+                        <div class="">
+                            <span class="bg-[var(--main-blue)] text-[var(--base-gray-500)] rounded-xl text-xs font-bold px-[8px] py-[2px]">CSS</span>
+                        </div>
+                        
+                        <div class="">
+                            <span class="bg-[var(--main-red)] text-[var(--base-gray-500)] rounded-xl text-xs font-bold px-[8px] py-[2px]">HTML</span>
+                        </div>
+                        
+                        <div class="">
+                            <span class="bg-[var(--main-yellow)] text-[var(--base-gray-500)] rounded-xl text-xs font-bold px-[8px] py-[2px]">Javascript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="m-auto bg-[var(--base-gray-400)] rounded-xl grid grid-cols-2 gap-[4px]">
+                <div class="rounded-lg mr-[1px] m-[12px]">
+                    <img class="m-auto" src="./assets/pagina-de-receita.svg" alt="Travelgram">
+                </div>
+                <div class="ml-[8px] m-[12px]">
+                    <div class="mt-[8px] m-auto">
+                        <p class="font-bold font-[family-name:var(--asap)] text-base text-[var(--base-gray-100)]">Página de receita</p>
+                        <p class="text-sm font-[family-name:var(--maven-pro)] text-[var(--base-gray-200)] mt-[8px]">Página com o passo a passo de uma receita para cupcakes</p>
+                    </div>
+                    <div class="flex gap-[8px] mt-[31px] mb-[8px] m-auto">
+                        <div class="">
+                            <span class="bg-[var(--main-purple)] text-[var(--base-gray-500)] rounded-xl text-xs font-bold px-[8px] py-[2px]">PHP</span>
+                        </div>
+                        
+                        <div class="">
+                            <span class="bg-[var(--main-blue)] text-[var(--base-gray-500)] rounded-xl text-xs font-bold px-[8px] py-[2px]">CSS</span>
+                        </div>
+                        
+                        <div class="">
+                            <span class="bg-[var(--main-red)] text-[var(--base-gray-500)] rounded-xl text-xs font-bold px-[8px] py-[2px]">HTML</span>
+                        </div>
+                        
+                        <div class="">
+                            <span class="bg-[var(--main-yellow)] text-[var(--base-gray-500)] rounded-xl text-xs font-bold px-[8px] py-[2px]">Javascript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="h-[787px] bg-[url(./assets/top-background.svg)] bg-no-repeat bg-cover flex-1">
+        <section class="mt-[128px] m-auto flex flex-col items-center justify-middle">
+            <p class="text-[var(--main-purple)] text-xl">Contato</p>
+            <h2 class="text-2xl text-[var(--base-gray-100)] mt-[8px] font-bold font-[family-name:var(--asap)]">Gostou do meu trabalho?</h2>
+            <p class="text-base text-[var(--base-gray-300)] mt-[20px] font-[family-name:var(--maven-pro)]">Entre em contato ou acompanhe as minhas redes sociais!</p>
+        </section>
+
+        <ul class="w-[400px] mt-[48px] mb-[200px] m-auto flex flex-col items-center justify-middle gap-[16px]">
+            <li class="w-[400px] h-[68px] bg-[var(--base-gray-400)] flex flex-row items-center justify-middle rounded-lg p-[20px]">
+                <a class="flex flex-row" href="http://linkedin.com" target="_blank">
+                    <img class="" src="./assets/linkedin-logo.svg" alt="Linkedin Logo">
+                    <p class="w-80 px-[12px] text-[var(--base-gray-200)] text-base font-[family-name:var(--maven-pro)] font-semibold">Linkedin</p>
+                    <img class="" src="./assets/arrowUpRight.svg" alt="Arrow Up Right">
+                </a>
+            </li>
+
+            <li class="w-[400px] h-[68px] bg-[var(--base-gray-400)] flex flex-row items-center justify-middle rounded-lg p-[20px]">
+                <a class="flex flex-row" href="http://instagram.com" target="_blank">
+                    <img class="" src="./assets/instagram-logo.svg" alt="Instagram Logo">
+                    <p class="w-80 px-[12px] text-[var(--base-gray-200)] text-base font-[family-name:var(--maven-pro)] font-semibold">Instagram</p>
+                    <img class="" src="./assets/arrowUpRight.svg" alt="Arrow Up Right">
+                </a>
+            </li>
+        </ul>
+    </footer>
+</body>
+</html>
